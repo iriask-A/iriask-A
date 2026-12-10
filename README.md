@@ -59,9 +59,7 @@ public class Ingkar {
 
 <p>
   <a href="mailto:i_askarbekova@kbtu.kz"><img src="https://img.shields.io/badge/email-i__askarbekova@kbtu.kz-c8693f?style=for-the-badge&logo=gmail&logoColor=f1e4d1&labelColor=1a1210" /></a>
-  <!-- add LinkedIn: replace YOUR-HANDLE and uncomment
-  <a href="https://www.linkedin.com/in/YOUR-HANDLE/"><img src="https://img.shields.io/badge/linkedin-connect-7a2e3a?style=for-the-badge&logo=linkedin&logoColor=f1e4d1&labelColor=1a1210" /></a>
-  -->
+  <a href="https://www.linkedin.com/in/ingkar-askarbekova-b86794360/"><img src="https://img.shields.io/badge/linkedin-connect-7a2e3a?style=for-the-badge&logo=linkedin&logoColor=f1e4d1&labelColor=1a1210" /></a>
 </p>
 
 <p align="center"><sub>☕ built between lectures in Almaty · palette: chocolate, terracotta, mustard, burgundy</sub></p>
