@@ -33,13 +33,6 @@ public class Ingkar {
 
 ### `$ ls ~/projects --featured`
 
-<p align="center">
-  <a href="https://github.com/iriask-A/Lost-Found"><img width="49%" src="https://github-readme-stats.vercel.app/api/pin/?username=iriask-A&repo=Lost-Found&bg_color=1a1210&title_color=d9a441&text_color=cdb8a3&icon_color=c8693f&border_color=3a2a22&border_radius=12" /></a>
-  <a href="https://github.com/iriask-A/student-grade-prediction-ml"><img width="49%" src="https://github-readme-stats.vercel.app/api/pin/?username=iriask-A&repo=student-grade-prediction-ml&bg_color=1a1210&title_color=d9a441&text_color=cdb8a3&icon_color=c8693f&border_color=3a2a22&border_radius=12" /></a>
-  <a href="https://github.com/iriask-A/Operating-Systems-System-Programming"><img width="49%" src="https://github-readme-stats.vercel.app/api/pin/?username=iriask-A&repo=Operating-Systems-System-Programming&bg_color=1a1210&title_color=d9a441&text_color=cdb8a3&icon_color=c8693f&border_color=3a2a22&border_radius=12" /></a>
-  <a href="https://github.com/iriask-A/spring-boot-project"><img width="49%" src="https://github-readme-stats.vercel.app/api/pin/?username=iriask-A&repo=spring-boot-project&bg_color=1a1210&title_color=d9a441&text_color=cdb8a3&icon_color=c8693f&border_color=3a2a22&border_radius=12" /></a>
-</p>
-
 | project | what it is | built with |
 |---|---|---|
 | [**Lost & Found**](https://github.com/iriask-A/Lost-Found) | report and reclaim lost items on the KBTU campus, JWT auth | Django REST · Angular · TypeScript |
@@ -49,11 +42,6 @@ public class Ingkar {
 | [**portfolio**](https://github.com/iriask-A/portfolio) | trilingual (kk / ru / en) personal website | JavaScript |
 
 ### `$ git log --graph --all`
-
-<p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=iriask-A&show_icons=true&include_all_commits=true&count_private=true&bg_color=1a1210&title_color=d9a441&text_color=cdb8a3&icon_color=c8693f&border_color=3a2a22&border_radius=12" height="165" />
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=iriask-A&layout=compact&langs_count=6&bg_color=1a1210&title_color=d9a441&text_color=cdb8a3&border_color=3a2a22&border_radius=12" height="165" />
-</p>
 
 <p align="center">
   <img src="https://streak-stats.demolab.com?user=iriask-A&background=1A1210&border=3A2A22&stroke=3A2A22&ring=C8693F&fire=D9A441&currStreakNum=F1E4D1&sideNums=F1E4D1&currStreakLabel=D9A441&sideLabels=CDB8A3&dates=8A7462&border_radius=12" width="80%" />
